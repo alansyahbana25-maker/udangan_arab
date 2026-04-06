@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>دعوة زفاف إسلامية</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700&family=Reem+Kufi:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Vibes&family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Sans+Arabic:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Musik Player -->
+    <div id="audio-container">
+        <audio id="bg-music" loop>
+            <source src="https://assets.mixkit.co/music/preview/mixkit-beautiful-dream-493.mp3" type="audio/mpeg">
+            متصفحك لا يدعم تشغيل الملفات الصوتية.
+        </audio>
+        <button id="music-btn" class="music-btn spinning">
+            <i class="fas fa-compact-disc"></i>
+        </button>
+    </div>
+
+    <!-- Main Mobile Container -->
+    <div class="mobile-container">
+        
+        <!-- Opening Screen (Cover) -->
+        <section id="cover" class="cover-screen">
+            <div class="cover-overlay"></div>
+            <div class="cover-content" data-aos="fade-up" data-aos-duration="1500">
+                <p class="subtitle">حفل زفاف</p>
+                <h1 class="title-font">روميو وجولييت</h1>
+                
+                <div class="guest-info">
+                    <p>إلى السيد/ة</p>
+                    <p>المحترم/ة</p>
+                    <h2 id="guest-name">ضيفنا العزيز</h2>
+                </div>
+                
+                <button id="open-invitation" class="btn-primary">
+                    <i class="fas fa-envelope-open-text"></i> افتح الدعوة
+                </button>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main id="main-content" style="display: none;">
+            
+            <!-- Hero / Intro -->
+            <section id="hero" class="section-padding text-center">
+                <div data-aos="fade-up">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3233/3233483.png" alt="Bismillah" class="bismillah-img">
+                    <h2 class="arabic-heading">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</h2>
+                    <p class="intro-text">
+                        "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ"
+                    </p>
+                    <p class="quran-ref">(سورة الروم: 21)</p>
+                </div>
+            </section>
+
+            <!-- Profil Mempelai -->
+            <section id="mempelai" class="section-padding text-center bg-soft">
+                <div data-aos="zoom-in" data-aos-duration="1000">
+                    <p class="subtitle gold-text">العريس والعروس</p>
+                    <h2 class="title-font section-title">الزوجان</h2>
+                </div>
+
+                <div class="couple-card" data-aos="fade-right">
+                    <div class="couple-photo groom-photo"></div>
+                    <h3 class="title-font">روميو مونتاجو</h3>
+                    <p>ابن السيد مونتاجو<br>& السيدة ليدي مونتاجو</p>
+                </div>
+
+                <div class="ampersand title-font" data-aos="zoom-in">&</div>
+
+                <div class="couple-card" data-aos="fade-left">
+                    <div class="couple-photo bride-photo"></div>
+                    <h3 class="title-font">جولييت كابوليت</h3>
+                    <p>ابنة السيد كابوليت<br>& السيدة ليدي كابوليت</p>
+                </div>
+            </section>
+
+            <!-- Save The Date & Countdown -->
+            <section id="save-date" class="section-padding text-center">
+                <div data-aos="fade-up">
+                    <p class="subtitle gold-text">احفظ التاريخ</p>
+                    <h2 class="title-font section-title">العد التنازلي للحدث</h2>
+                </div>
+
+                <div class="countdown-container" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="count-box">
+                        <span id="days">00</span>
+                        <p>يوم</p>
+                    </div>
+                    <div class="count-box">
+                        <span id="hours">00</span>
+                        <p>ساعة</p>
+                    </div>
+                    <div class="count-box">
+                        <span id="minutes">00</span>
+                        <p>دقيقة</p>
+                    </div>
+                    <div class="count-box">
+                        <span id="seconds">00</span>
+                        <p>ثانية</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Event Details -->
+            <section id="acara" class="section-padding bg-soft">
+                <div class="text-center" data-aos="fade-up">
+                    <p class="subtitle gold-text">تفاصيل الحفل</p>
+                    <h2 class="title-font section-title">برنامج الحفل</h2>
+                </div>
+
+                <div class="event-card" data-aos="fade-up">
+                    <div class="event-icon"><i class="fas fa-ring"></i></div>
+                    <h3>عقد النكاح</h3>
+                    <div class="event-info">
+                        <p><i class="far fa-calendar-alt"></i> الأحد، 20 ديسمبر 2026</p>
+                        <p><i class="far fa-clock"></i> 08.00 - 10.00 صباحاً</p>
+                    </div>
+                    <div class="event-location">
+                        <p><strong>مسجد البناء الكبير</strong></p>
+                        <p>شارع بينتو ساتو، جيلورا، جاكرتا</p>
+                    </div>
+                </div>
+
+                <div class="event-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="event-icon"><i class="fas fa-glass-cheers"></i></div>
+                    <h3>حفل الاستقبال</h3>
+                    <div class="event-info">
+                        <p><i class="far fa-calendar-alt"></i> الأحد، 20 ديسمبر 2026</p>
+                        <p><i class="far fa-clock"></i> 11.00 - 02.00 مساءً</p>
+                    </div>
+                    <div class="event-location">
+                        <p><strong>قاعة فندق جراند</strong></p>
+                        <p>شارع جنرال سوديرمان، جاكرتا</p>
+                    </div>
+                </div>
+
+                <div class="map-container" data-aos="zoom-in">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126920.24037542261!2d106.74104118836248!3d-6.229746536551187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e970260951%3A0xcce29711d6b3f35c!2sJakarta%20Pusat%2C%20Kota%20Jakarta%20Pusat%2C%20Daerah%20Khusus%20Ibukota%20Jakarta!5e0!3m2!1sar!2sar!4v1689230584445!5m2!1sar!2sar" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                
+                <div class="text-center mt-3" data-aos="fade-up">
+                    <a href="https://maps.app.goo.gl/..." target="_blank" class="btn-secondary">
+                        <i class="fas fa-map-marked-alt"></i> فتح في خرائط جوجل
+                    </a>
+                </div>
+            </section>
+
+            <!-- Galeri -->
+            <section id="galeri" class="section-padding text-center">
+                <div data-aos="fade-up">
+                    <p class="subtitle gold-text">لحظاتنا</p>
+                    <h2 class="title-font section-title">صـور الذكريات</h2>
+                </div>
+
+                <div class="swiper galeriSwiper" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="foto/1.jpeg" alt="Memory 1"></div>
+                        <div class="swiper-slide"><img src="foto/2.jpeg" alt="Memory 2"></div>
+                        <div class="swiper-slide"><img src="foto/3.jpeg" alt="Memory 3"></div>
+                        <div class="swiper-slide"><img src="foto/4.jpeg" alt="Memory 4"></div>
+                        <div class="swiper-slide"><img src="foto/5.jpeg" alt="Memory 5"></div>
+                        <div class="swiper-slide"><img src="foto/6.jpeg" alt="Memory 6"></div>
+                        <div class="swiper-slide"><img src="foto/7.jpeg" alt="Memory 7"></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </section>
+
+            <!-- Digital Gift -->
+            <section id="gift" class="section-padding bg-soft text-center">
+                <div data-aos="fade-up">
+                    <p class="subtitle gold-text">شاركنا الفرحة</p>
+                    <h2 class="title-font section-title">هدية الزفاف</h2>
+                    <p class="intro-text">للأهل والأصدقاء الذين يرغبون في تقديم الهدايا، يمكنكم الإرسال عبر الحسابات التالية:</p>
+                </div>
+
+                <div class="gift-card" data-aos="fade-up" data-aos-delay="100">
+                    <p class="rekening-num" id="rek-bni">1234567890</p>
+                    <p class="rekening-name">باسم: روميو مونتاجو</p>
+                    <button class="btn-copy" onclick="copyText('rek-bni')"><i class="far fa-copy"></i> نسخ الرقم</button>
+                </div>
+            </section>
+
+            <!-- RSVP & Ucapan -->
+            <section id="rsvp" class="section-padding">
+                <div class="text-center" data-aos="fade-up">
+                    <p class="subtitle gold-text">تأكيد الحضور والتهاني</p>
+                    <h2 class="title-font section-title">شاركنا بكلمة طيبة</h2>
+                </div>
+
+                <div class="rsvp-card" data-aos="zoom-in">
+                    <form id="rsvp-form">
+                        <div class="form-group">
+                            <label>الاسم الكامل</label>
+                            <input type="text" id="sender-name" class="form-control" placeholder="أدخل اسمك" required>
+                        </div>
+                        <div class="form-group">
+                            <label>تاكيد الحضور</label>
+                            <select id="attendance" class="form-control" required>
+                                <option value="Hadir">حاضر</option>
+                                <option value="Mungkin Hadir">ربما أحضر</option>
+                                <option value="Tidak Hadir">أعتذر عن الحضور</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>الرسالة والتهنئة</label>
+                            <textarea id="message" class="form-control" rows="3" placeholder="أكتب دعاءك وتهنئتك هنا" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-100"><i class="fas fa-paper-plane"></i> إرسال</button>
+                    </form>
+                </div>
+
+                <!-- Daftar Ucapan -->
+                <div class="wishes-container" data-aos="fade-up">
+                    <h3 class="wishes-title">الأمنيات والدعوات <span class="badge" id="wish-count">0</span></h3>
+                    <div id="wishes-list" class="wishes-list">
+                        <!-- Wishes dynamic -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer text-center">
+                <p>إنه لشرف وسعادة لنا أن تشاركونا فرحتنا بالحضور والدعاء.</p>
+                <p>شكراً لكم وبارك الله فيكم.</p>
+                <h2 class="title-font">روميو وجولييت</h2>
+                <div class="footer-credit">
+                    <p>صُمم بكل <i class="fas fa-heart" style="color: #d18d9b;"></i> بواسطة Premium Invite</p>
+                </div>
+            </footer>
+            
+        </main>
+
+        <div id="petals-container"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
